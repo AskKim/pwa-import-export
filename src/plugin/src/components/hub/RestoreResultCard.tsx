@@ -20,7 +20,7 @@ import type { ImportSummaryLine } from '../../domain/importedAnimalCompleteness'
 interface RestoreResultCardProps {
   /** The restore's summary lines, already written for a keeper. `null` renders nothing. */
   lines: ImportSummaryLine[] | null;
-  /** Opens the animal a changed-animal line names, when the host can navigate there. */
+  /** Opens the record a changed-record line names, when the host can navigate there. */
   onOpen?: ((animalId: string) => void) | undefined;
 }
 

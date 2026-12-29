@@ -129,9 +129,9 @@ export function createHubExporterRunner({
       setExporterFeedback(null);
       try {
         let workingSnapshot = snapshot;
-        const isAnimalTransfer = descriptor.id === 'single-animal-transfer-file';
+        const isSingleRecordTransfer = descriptor.id === 'single-record-transfer-file' || descriptor.id === 'single-animal-transfer-file';
         if (
-          (isAnimalTransfer ||
+          (isSingleRecordTransfer ||
             (descriptor.category === 'pedigree_document' &&
               (descriptor.id === 'breeder-showcase-html' ||
                 settings.includePhotoOnPedigree !== false))) &&
@@ -167,7 +167,7 @@ export function createHubExporterRunner({
         let message = artifact.summary;
         if (artifact.binaryContent) {
           await downloadBinaryFile(artifact.filename, artifact.binaryContent, artifact.mimeType);
-        } else if (isAnimalTransfer) {
+        } else if (isSingleRecordTransfer) {
           // The transfer file goes to the share sheet (email, messages, nearby share) and falls
           // back to a normal download where no share sheet is offered.
           const outcome = await shareTextFileOrDownload({

@@ -24,7 +24,7 @@ export function HubCalendarImportSection({ onOpenCalendarImport }: HubCalendarIm
           2C · Calendar File Import
         </div>
         <h3 className={HUB_CLASS_11}>
-          Match tasks from your breeding calendar
+          Match tasks from your schedule calendar
         </h3>
         <p className={HUB_CLASS_10}>
           Read an <span className="font-mono">.ICS</span> file, see which entries became pairings the

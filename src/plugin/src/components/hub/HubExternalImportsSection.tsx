@@ -67,7 +67,7 @@ export function HubExternalImportsSection({
               : '2B · Other Platform Spreadsheets & JSON'}
           </div>
           <p className={`${CLASSES.b} mt-1`}>
-            Other programs’ spreadsheets and JSON pedigrees. The app’s own Herd
+            Other programs’ spreadsheets and JSON exports. The app’s own
             (<span className="font-mono">.CSV</span>) is imported in <strong>2A</strong> above.
           </p>
         </div>

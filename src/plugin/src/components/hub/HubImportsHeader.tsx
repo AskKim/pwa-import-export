@@ -41,7 +41,7 @@ export function HubImportsHeader({
             Imports
           </h2>
           <p className={HUB_CLASS_10}>
-            Restore or merge native Pedigree backup files first, or import records
+            Restore or merge native app backup files first, or import records
             from the external platforms below.
           </p>
         </div>
