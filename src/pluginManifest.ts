@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pwa-import-export',
-  version: '0.1.0-alpha.2',
+  version: '0.1.0-alpha.3',
   moduleId: 'pwa-import-export',
   kind: 'panel',
   title: 'PWA Import / Export Hub Primitives Plugin',

@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pwa-import-export",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Generic React import/export hub hooks, backup/restore action types, directory sync hooks, and reusable hub sections for offline-first TypeScript/React PWAs.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,11 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./PrintableReportsButton": {
+      "types": "./src/plugin/src/components/hub/PrintableReportsButton.tsx",
+      "import": "./src/plugin/src/components/hub/PrintableReportsButton.tsx"
+    }
   },
   "files": [
     "dist",
